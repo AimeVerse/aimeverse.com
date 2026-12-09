@@ -23,7 +23,7 @@
     '<a href="technology/" data-route="technology/" data-nav-link>Technology</a>' +
     '<a href="platform/" data-route="platform/" data-nav-link>Platform</a>' +
     '<a href="xpell-ai/" data-route="xpell-ai/" data-nav-link>xpell-ai</a>' +
-    '<a href="projects/" data-route="projects/" data-nav-link>Projects</a>' +
+    '<a href="projects/" data-route="projects/" data-nav-link>Solutions</a>' +
     '<a href="blog/" data-route="blog/" data-nav-link>Blog</a>' +
     '<a href="about/" data-route="about/" data-nav-link>About</a>' +
     '<a href="contact/" data-route="contact/" data-nav-link>Contact</a>' +
@@ -32,13 +32,13 @@
 
   var footerFallback =
     '<footer class="site-footer"><div class="container footer-inner">' +
-    '<p class="footer-description">Aime Technologies builds AI-native runtime systems for real-time human and AI collaboration.</p>' +
+    '<p class="footer-description">Aime Technologies builds and operates AI agents for business workflows.</p>' +
     '<nav class="footer-nav" aria-label="Footer navigation">' +
     '<a href="index.html" data-route="index.html">Home</a>' +
     '<a href="technology/" data-route="technology/">Technology</a>' +
     '<a href="platform/" data-route="platform/">Platform</a>' +
     '<a href="xpell-ai/" data-route="xpell-ai/">xpell-ai</a>' +
-    '<a href="projects/" data-route="projects/">Projects</a>' +
+    '<a href="projects/" data-route="projects/">Solutions</a>' +
     '<a href="blog/" data-route="blog/">Blog</a>' +
     '<a href="about/" data-route="about/">About</a>' +
     '<a href="contact/" data-route="contact/">Contact</a>' +
@@ -52,7 +52,7 @@
     '<a href="https://www.instagram.com/aimetechnologies" target="_blank" rel="noopener noreferrer">Instagram</a>' +
     '<a href="https://x.com/Aimeverseai" target="_blank" rel="noopener noreferrer">X</a>' +
     "</div></section>" +
-    '<div class="footer-legal"><p class="copyright">&copy; 2026 Aime Technologies</p><p class="tagline">Building AI-native systems.</p></div>' +
+    '<div class="footer-legal"><p class="copyright">&copy; 2026 Aime Technologies</p><p class="tagline">AI agents and automation for business.</p></div>' +
     "</div></footer>";
 
   function relativePath(fromDirPath, targetPath, targetIsDir) {
@@ -78,7 +78,7 @@
     var rel = segments.join("/");
 
     if (!rel) {
-      rel = "index.html";
+      rel = targetIsDir ? "./" : "index.html";
     } else if (targetIsDir && !rel.endsWith("/")) {
       rel += "/";
     }
@@ -88,7 +88,7 @@
 
   function routeToHref(route) {
     var clean = route ? route.replace(/^\/+/, "") : "";
-    var target = clean ? clean : "index.html";
+    var target = clean === "index.html" ? "" : clean;
     var targetUrl = new URL(target, siteRootUrl);
     var currentDirUrl = new URL(".", window.location.href);
 

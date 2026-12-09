@@ -6,7 +6,7 @@
     <title>Xpell Platform | Aime Technologies</title>
     <meta
       name="description"
-      content="High-level overview of the Xpell platform layers and runtime architecture."
+      content="Explore the open Xpell runtime that underpins Aime Technologies’ agent and automation work."
     />
     <link rel="canonical" href="https://aimeverse.com/platform/" />
     <link rel="stylesheet" href="../assets/css/style.css" />
@@ -51,132 +51,23 @@
 
     <main id="main-content" tabindex="-1">
       <div class="container">
-        <h1 class="page-title">Xpell Platform</h1>
-        <p class="lead">
-          Xpell is a layered runtime platform for AI-native systems. This page is a high-level map of the core parts,
-          not deep package documentation.
-        </p>
-
+        <h1 class="page-title">The Xpell platform</h1>
+        <p class="lead">Xpell is the open runtime behind Aime Technologies’ work on apps, agents, and connected systems.</p>
         <section class="section" id="xpell-platform-components" aria-labelledby="xpell-platform-components-title">
           <h2 id="xpell-platform-components-title">Xpell Platform Components</h2>
-          <p class="muted">
-            Xpell is the AI-native platform behind Aime Technologies systems. It combines real-time execution,
-            semantic memory, and a dynamic UI runtime so agents and applications can stay consistent while evolving.
-          </p>
-          <p class="muted">
-            These are the core building blocks that make Xpell a full platform rather than a thin model wrapper.
-          </p>
-
-          <div class="grid">
-            <article class="card">
-              <h3>Xpell Runtime Engine</h3>
-              <p class="meta">AI-native execution core</p>
-              <p>
-                The runtime engine coordinates live agent behavior across reasoning steps, model actions, workflows,
-                triggers, scheduling, and shared state transitions.
-              </p>
-              <p>It is tuned for low-latency decisions that remain reliable across both client and server runtimes.</p>
-              <p><strong>Capabilities</strong></p>
-              <ul class="list">
-                <li>Real-time workflow execution</li>
-                <li>Trigger and scheduling orchestration</li>
-                <li>State-aware agent actions</li>
-                <li>Consistent runtime behavior across environments</li>
-              </ul>
-            </article>
-
-            <article class="card">
-              <h3>XDB Semantic Database</h3>
-              <p class="meta">Graph + vector memory for knowledge</p>
-              <p>
-                XDB stores entities, documents, embeddings, metadata, and relationships in one semantic data layer.
-              </p>
-              <p>
-                This foundation supports retrieval-augmented generation, contextual responses, personalization, and
-                durable memory across sessions.
-              </p>
-              <p><strong>Capabilities</strong></p>
-              <ul class="list">
-                <li>Unified entity and embedding storage</li>
-                <li>Semantic retrieval for RAG</li>
-                <li>Relationship-aware context</li>
-                <li>Long-lived conversational memory</li>
-              </ul>
-            </article>
-
-            <article class="card">
-              <h3>Xpell-UI</h3>
-              <p class="meta">AI-native UI framework (2D + 3D)</p>
-              <p>
-                Xpell-UI (XUI) allows interfaces to be generated and updated through intent, schema, and runtime
-                data instead of manual component wiring.
-              </p>
-              <p>Xpell also includes a spatial runtime layer for 3D interfaces, built on three.js.</p>
-              <p><strong>Capabilities</strong></p>
-              <ul class="list">
-                <li>Schema and data-driven views</li>
-                <li>Dynamic dashboards, forms, and applications</li>
-                <li>AI-assisted UI evolution</li>
-                <li>3D and spatial UI layer (three.js)</li>
-              </ul>
-            </article>
-
-            <article class="card">
-              <h3>xnode (Xpell Server)</h3>
-              <p class="meta">Server execution layer</p>
-              <p>
-                xnode runs Xpell on the backend and coordinates agents, data access, and real-time operations across
-                services.
-              </p>
-              <p>It provides the server-side runtime base required for full-stack AI-native applications.</p>
-              <p><strong>Capabilities</strong></p>
-              <ul class="list">
-                <li>Backend runtime execution</li>
-                <li>Agent and data orchestration</li>
-                <li>Real-time operations across services</li>
-                <li>Full-stack platform foundation</li>
-              </ul>
-            </article>
-
-            <article class="card">
-              <h3>Wormholes</h3>
-              <p class="meta">Real-time communication layer</p>
-              <p>
-                Wormholes is Xpell&apos;s lightweight bidirectional communication layer that keeps runtime state
-                synchronized in real time.
-              </p>
-              <p>
-                It propagates UI updates, agent actions, data changes, and workflow events between server and client.
-              </p>
-              <p><strong>Capabilities</strong></p>
-              <ul class="list">
-                <li>Bidirectional realtime synchronization</li>
-                <li>UI, data, and workflow event propagation</li>
-                <li>Multi-device consistency</li>
-                <li>Low-latency system coordination</li>
-              </ul>
-            </article>
+          <p>The Xpell site explains how the runtime, interfaces, services, and agents work together. The 2.1.0 release notes list the twelve SDK packages published on npm and what each release provides.</p>
+          <ul class="list">
+            <li><strong>Xpell Core:</strong> modules, objects, state and events for real-time applications.</li>
+            <li><strong>XNode and Wormholes:</strong> server runtime and two-way communication between services and clients.</li>
+            <li><strong>Xpell UI and 3D:</strong> building blocks for interactive interfaces and spatial experiences.</li>
+            <li><strong>XAgent:</strong> TypeScript building blocks for agents, tools and approval flows.</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-accent" href="https://xpell.ai/releases/2.1.0/">Xpell 2.1.0 release notes</a>
+            <a class="btn btn-ghost" href="https://xpell.ai/architecture/">Explore the architecture</a>
           </div>
-
-          <p class="muted">
-            Technical documentation, examples, and downloads live on
-            <a href="https://xpell.ai">xpell.ai</a>.
-          </p>
         </section>
-
-        <!-- <section class="section" aria-labelledby="downloads-title">
-          <h2 id="downloads-title">Downloads</h2>
-          <div class="card">
-            <ul class="list">
-              <li>GitHub: coming soon</li>
-              <li>Codex skill: coming soon</li>
-            </ul>
-          </div>
-        </section> -->
-
-        <div class="actions section">
-          <a class="btn btn-accent" href="../projects/" data-route="projects/">See demos in Projects</a>
-        </div>
+        <p class="muted section">Looking for help building a solution? <a href="../projects/" data-route="projects/">Explore our services and Pulse</a>.</p>
       </div>
     </main>
 
