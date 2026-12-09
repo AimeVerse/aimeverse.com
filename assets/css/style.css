@@ -68,7 +68,8 @@ ol {
   left: var(--space-3);
   padding: var(--space-2) var(--space-3);
   position: absolute;
-  top: -3rem;
+  top: 0;
+  transform: translateY(-110%);
   z-index: 1000;
   border-radius: 0.4rem;
   text-decoration: none;
@@ -76,7 +77,7 @@ ol {
 }
 
 .skip-link:focus {
-  top: var(--space-3);
+  transform: translateY(var(--space-3));
 }
 
 .site-header {
@@ -405,5 +406,119 @@ main {
     align-items: flex-start;
     flex-direction: column;
     gap: 0.35rem;
+  }
+}
+
+/* Illustrative workflow: the steps remain readable without motion. */
+.agent-flow {
+  --flow-gap: 1.8rem;
+}
+
+.agent-flow-label,
+.agent-flow-role {
+  color: var(--accent);
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.agent-flow-label {
+  margin-bottom: var(--space-1);
+}
+
+.agent-flow-steps {
+  display: grid;
+  gap: var(--flow-gap);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  list-style: none;
+  margin: var(--space-4) 0 0;
+  padding: 0;
+}
+
+.agent-flow-step {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  padding: var(--space-3);
+  position: relative;
+}
+
+.agent-flow-step h3 {
+  font-size: 1.05rem;
+  line-height: 1.35;
+  margin: var(--space-1) 0;
+}
+
+.agent-flow-step p {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.agent-flow-step:not(:last-child)::before {
+  border-top: 1px solid var(--accent);
+  content: "";
+  left: 100%;
+  position: absolute;
+  top: 50%;
+  width: var(--flow-gap);
+}
+
+.agent-flow-step:not(:last-child)::after {
+  border-right: 1px solid var(--accent);
+  border-top: 1px solid var(--accent);
+  content: "";
+  height: 0.45rem;
+  left: calc(100% + var(--flow-gap) - 0.55rem);
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%) rotate(45deg);
+  width: 0.45rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .agent-flow-step:nth-child(n) {
+    animation: agent-flow-arrive 0.8s ease-out both;
+    animation-delay: calc(var(--flow-index, 0) * 0.66s);
+  }
+
+  .agent-flow-step:nth-child(2) { --flow-index: 1; }
+  .agent-flow-step:nth-child(3) { --flow-index: 2; }
+  .agent-flow-step:nth-child(4) { --flow-index: 3; }
+
+  @keyframes agent-flow-arrive {
+    40% {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(25, 195, 125, 0.15);
+    }
+  }
+}
+
+@media (max-width: 840px) {
+  .agent-flow-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .agent-flow-step:not(:last-child)::before {
+    border-left: 1px solid var(--accent);
+    border-top: 0;
+    height: var(--flow-gap);
+    left: 50%;
+    top: 100%;
+    width: 0;
+  }
+
+  .agent-flow-step:not(:last-child)::after {
+    left: 50%;
+    top: calc(100% + var(--flow-gap) - 0.55rem);
+    transform: translateX(-50%) rotate(135deg);
+  }
+}
+
+@media (min-width: 841px) and (max-width: 980px) {
+  .site-nav {
+    gap: var(--space-2);
   }
 }

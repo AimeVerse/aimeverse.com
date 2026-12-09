@@ -4,9 +4,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Aime Technologies | Building AI-Native Systems</title>
+  <title>Aime Technologies | AI Agents and Automation for Business</title>
   <meta name="description"
-    content="Aime Technologies builds runtime infrastructure and intelligent agents for real-time collaboration between humans and AI." />
+    content="Aime Technologies designs, builds, deploys, and operates AI agents that automate everyday business workflows." />
+  <link rel="canonical" href="https://aimeverse.com/" />
   <link rel="stylesheet" href="assets/css/style.css" />
   <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9W4KQRMBMG"></script>
@@ -51,56 +52,67 @@
   <main id="main-content" tabindex="-1">
     <div class="container">
       <section class="hero" aria-labelledby="hero-title">
-        <h1 id="hero-title">Building AI-Native Systems</h1>
-        <p class="lead">
-          Aime Technologies builds runtime infrastructure and intelligent agents designed for real-time collaboration
-          between humans and AI.
-        </p>
-        <div class="hero-logo-wrap">
-          <img class="hero-logo" src="assets/img/aime-logo.svg" alt="Aime logo" />
-        </div>
-        <div class="actions actions-center">
-          <a class="btn btn-accent" href="https://xpell.ai">Explore Xpell.AI</a>
+        <h1 id="hero-title">AI agents for everyday business workflows</h1>
+        <p class="lead">We design, build, deploy, and operate AI agents that handle repetitive work so your team can focus on the tasks that need them.</p>
+        <div class="actions">
+          <a class="btn btn-accent" href="contact/" data-route="contact/">Tell us what you need</a>
+          <a class="btn btn-ghost" href="projects/" data-route="projects/">Explore solutions</a>
         </div>
       </section>
 
-      <section class="section" aria-labelledby="architecture-title">
-        <h2 id="architecture-title">AI-Native Architecture</h2>
-        <ul class="list">
-          <li>Interfaces are represented as structured data, not hard-coded views.</li>
-          <li>Actions and handlers are serializable so AI can reason about them safely.</li>
-          <li>State is formalized and observable, enabling deterministic runtime behavior.</li>
-          <li>Events drive updates across clients, services, and AI agents in real time.</li>
-        </ul>
-      </section>
-
-      <section class="section" aria-labelledby="xpell-alpha-title">
-        <h2 id="xpell-alpha-title">Xpell 2 Alpha</h2>
-        <p class="muted">
-          Xpell 2 Alpha is our current runtime foundation for AI-native systems. The focus is simple: explicit models,
-          serializable behavior, and predictable collaboration loops.
-        </p>
+      <section class="section agent-flow" aria-labelledby="agent-flow-title">
+        <p class="agent-flow-label">Example workflow</p>
+        <h2 id="agent-flow-title">How agents work with your team</h2>
+        <p class="muted">A customer asks to move a booking. Two agents handle the routine steps, and a team member makes the call when an exception needs approval.</p>
+        <ol class="agent-flow-steps" role="list">
+          <li class="agent-flow-step">
+            <span class="agent-flow-role">Customer</span>
+            <h3>A request comes in</h3>
+            <p>“Can I move my booking to Friday?”</p>
+          </li>
+          <li class="agent-flow-step">
+            <span class="agent-flow-role">Intake agent</span>
+            <h3>Understand the request</h3>
+            <p>Identify the booking and pass the requested date to the scheduling agent.</p>
+          </li>
+          <li class="agent-flow-step">
+            <span class="agent-flow-role">Scheduling agent</span>
+            <h3>Check the calendar</h3>
+            <p>Offer available times within the rules. Send exceptions to the team before changing the booking.</p>
+          </li>
+          <li class="agent-flow-step">
+            <span class="agent-flow-role">Team member</span>
+            <h3>Decide on exceptions</h3>
+            <p>Approve a change or choose an alternative. The agent relays the decision to the customer.</p>
+          </li>
+        </ol>
       </section>
 
       <section class="section" aria-labelledby="projects-title">
-        <h2 id="projects-title">Projects</h2>
-        <div class="grid grid-3">
+        <h2 id="projects-title">Start with one workflow</h2>
+        <div class="grid grid-2">
           <article class="card">
-            <h3>Xpell</h3>
-            <p>Runtime platform for structured state, event-driven execution, and AI collaboration workflows.</p>
-            <a href="platform/" data-route="platform/">Learn more</a>
+            <h3>AI agents built for your business</h3>
+            <p>Start with one task your team repeats, such as answering common questions or routing incoming requests. We build around your existing tools and decide with you when a person needs to step in.</p>
+            <a href="projects/" data-route="projects/">See ways to work with us</a>
           </article>
           <article class="card">
-            <h3>AIME</h3>
-            <p>Reference AI agent experiment used to test architecture decisions and runtime behavior.</p>
-            <a href="projects/" data-route="projects/">Learn more</a>
-          </article>
-          <article class="card">
-            <h3>VIBE</h3>
-            <p>UX layer planned on top of Xpell 2. Design and product details will come later.</p>
-            <a href="projects/" data-route="projects/">Learn more</a>
+            <h3>Pulse for small businesses</h3>
+            <p>Pulse gives food and drink businesses a public menu they can update from an owner console. It’s a separate product from our custom agent work.</p>
+            <a href="projects/#pulse">Learn about Pulse</a>
           </article>
         </div>
+      </section>
+
+      <section class="section" aria-labelledby="partners-title">
+        <h2 id="partners-title">For systems integrators</h2>
+        <p class="muted">Talk to us about agent technology and implementation for your client projects.</p>
+      </section>
+
+      <section class="section" aria-labelledby="architecture-title">
+        <h2 id="architecture-title">Built on Xpell</h2>
+        <p class="muted">Xpell is the open runtime behind our work. Explore the <a href="platform/" data-route="platform/">technical foundation</a>.</p>
+        <p class="muted" id="xpell-alpha-title"><strong>Xpell 2.1.0 is now available.</strong> <a href="https://xpell.ai/releases/2.1.0/">Read the release notes &rarr;</a></p>
       </section>
 
       <section class="section" aria-labelledby="blog-title">
@@ -117,7 +129,7 @@
           <article class="card">
             <p class="meta">February 15, 2026</p>
             <h3>Xpell 2 Alpha: Runtime Direction</h3>
-            <p>An overview of the current package hierarchy and near-term goals for the platform.</p>
+            <p>From the archive: the package hierarchy and goals during the Xpell 2 Alpha period.</p>
             <a href="blog/posts/xpell-2-alpha.html" data-route="blog/posts/xpell-2-alpha.html">Read post</a>
           </article>
         </div>
