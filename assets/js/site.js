@@ -241,7 +241,21 @@
       });
   }
 
+  function loadPulseEmbed() {
+    var launcherUrl = "https://pulse.aimeverse.com/pulse-embed/v1/launcher.js";
+    if (window.location.origin !== "https://aimeverse.com" ||
+        document.querySelector('script[src="' + launcherUrl + '"]')) {
+      return;
+    }
+
+    var launcher = document.createElement("script");
+    launcher.async = true;
+    launcher.src = launcherUrl;
+    document.head.appendChild(launcher);
+  }
+
   function initSite() {
+    loadPulseEmbed();
     var headerUrl = new URL("partials/header.html", siteRootUrl);
     var footerUrl = new URL("partials/footer.html", siteRootUrl);
 
